@@ -164,7 +164,10 @@ if (i + 1) % 100 == 0:
             plt.axis("off")
             plt.show()
 
-    
+# google colab
+https://colab.research.google.com/drive/1_gLUp1Rc0L0qYZn4qIphLhczScHbaEFs#scrollTo=jTE9yq3jI0V3
+<img width="481" height="504" alt="image" src="https://github.com/user-attachments/assets/d9a8783f-9c51-4005-b2eb-719e90ff32ae" />
+
 
 
 ## Conclusion:
